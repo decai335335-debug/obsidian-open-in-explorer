@@ -125,6 +125,10 @@ A: 不会。`explorer.exe /select,"路径"` 对中文和常见特殊字符均兼
 
 ### 长期愿景
 - 成为 Obsidian 与本地文件系统之间的「快速通道」工具集，未来可能扩展「在终端中打开当前目录」等衍生功能
+- 与视频学习工作流深度整合 —— 结合 [bilibili-sub-md](https://github.com/decai335335-debug/bilibili-sub-md) 字幕下载工具，实现「笔记 ↔ 字幕源文件 ↔ 视频资源」的三向快速跳转
+
+**相关项目：**
+- [bilibili-sub-md](https://github.com/decai335335-debug/bilibili-sub-md) —— 一键批量下载 Bilibili 视频字幕，输出 Markdown / SRT / TXT，Obsidian 友好
 
 **如何参与：**
 - 有需求？提交 Issue
