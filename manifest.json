@@ -1,0 +1,9 @@
+{
+	"id": "open-in-explorer",
+	"name": "Open in Explorer",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Press Ctrl+Shift+F to open the current note's folder in the system file explorer.",
+	"author": "Custom",
+	"isDesktopOnly": true
+}
